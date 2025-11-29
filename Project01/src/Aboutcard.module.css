@@ -1,0 +1,33 @@
+.mainContainer {
+  width: 100vw;
+  /* background-color: beige; */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.cardHolder {
+  height: 40vh;
+  width: 85vw;
+  /* border: 2px solid black; */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+.container {
+  height: 40vh;
+  width: 28vw;
+  /* background-color: aqua; */
+  text-align: center;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.logo {
+  height: 13vh;
+  width: 6vw;
+  object-fit: cover;
+}
+.passage {
+  color: #1e1e1e80;
+}

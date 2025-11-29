@@ -1,0 +1,26 @@
+.container {
+  height: 33vh;
+  width: 45vw;
+  /* border: 2px solid black; */
+  flex-shrink: 0;
+  margin-right: 2.5rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  text-align: start;
+  border-radius: 0.5rem;
+  background-color: #c1dcdc;
+  color: #1e1e1ebf;
+}
+.MainContainer {
+  height: 35vh;
+  width: 93vw;
+  /* border: 2px solid green; */
+  margin-top: 3rem;
+  margin-left: 5.5rem;
+  display: flex;
+  flex-direction: row;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  box-sizing: border-box;
+}

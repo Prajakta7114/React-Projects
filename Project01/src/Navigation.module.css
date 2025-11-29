@@ -1,0 +1,70 @@
+.mainConatiner {
+  height: 60vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: row;
+  background-color: #c1dcdc;
+}
+.container1 {
+  height: 52vh;
+  width: 50vw;
+  padding-left: 5rem;
+  padding-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  /* border: 2px solid red; */
+}
+.img {
+  height: 4vh;
+  width: 12.5vw;
+  object-fit: cover;
+  margin-bottom: 2rem;
+}
+.passage {
+  color: #1e1e1e80;
+}
+.logoContainer {
+  height: 8vh;
+  width: 15vw;
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: row;
+  /* border: 2px solid yellow; */
+}
+.logo {
+  height: 8.7vh;
+  width: 4vw;
+  object-fit: cover;
+}
+.paragraph {
+  margin-top: 7.5rem;
+  color: #1e1e1e80;
+}
+.container2 {
+  height: 52vh;
+  width: 50vw;
+  padding-right: 5rem;
+  padding-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  /* border: 2px solid red; */
+}
+.container {
+  height: 40vh;
+  width: 35vw;
+  margin-left: 8rem;
+  display: flex;
+  flex-direction: row;
+  /* border: 2px solid green; */
+}
+.card {
+  height: 35vh;
+  width: 12vw;
+  display: flex;
+  color: #1e1e1e80;
+  flex-direction: column;
+  /* border: 2px solid blue;  */
+}
+.headline {
+  color: #1e1e1e;
+}

@@ -1,0 +1,77 @@
+.container {
+  height: 85vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  /* background-color: rgb(139, 174, 239); */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mainContainer {
+  height: 70vh;
+  width: 85vw;
+  /* border: 2px solid blue; */
+  /* background-color:#C1DCDC; */
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.Plants {
+  height: 60vh;
+  width: 18.5vw;
+  /* border: 2px solid rgb(210, 13, 13); */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.img {
+  height: 55vh;
+  width: 18.5vw;
+  border-radius: 0.3rem;
+  transition: 0.3s ease;
+}
+.img:hover {
+  transform: scale(1.05); /* slightly bigger */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.price {
+  color: #1e1e1e80;
+}
+.plantCard {
+  height: 45vh;
+  width: 18.5vw;
+  display: flex;
+}
+.plantHolder {
+  height: 70vh;
+  width: 18vw;
+  /* background-color: thistle; */
+}
+.plantCard {
+  height: 60vh;
+  width: 18.5vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* gap: 1rem; */
+}
+.seeMore {
+  height: 7vh;
+  width: 12vw;
+  background-color: #c1dcdc;
+  /* border: 2px solid black; */
+  border: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.4rem;
+  gap: 0.5rem;
+  color: #1e1e1e;
+}
+.paragraph {
+  color: #1e1e1e80;
+  padding-right: 4rem;
+}

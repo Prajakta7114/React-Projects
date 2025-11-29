@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Poppins;
+}
+.container {
+  height: 13vh;
+  width: 100vw;
+  /* border: 2px solid red; */
+}
+.navContainer {
+  /* width: 99vw; */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.navItem {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  margin-left: 3rem;
+  margin-right: 5.3rem;
+  margin-top: 1.5rem;
+  gap: 3rem;
+}
+.product {
+  color: #1e1e1e80;
+}
+.home {
+  color: #1e1e1e;
+}

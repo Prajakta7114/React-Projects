@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.mainContainer {
+  /* background-color: rgb(231, 192, 164); */
+  height: 70vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  height: 65vh;
+  width: 85vw;
+  background-color: #c1dcdc;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: row;
+}
+.sectionText {
+  /* border: 2px solid black; */
+  height: 65vh;
+  width: 35vw;
+  margin-left: 2rem;
+}
+.sectionImg {
+  /* border: 2px solid black; */
+  height: 65vh;
+  width: 50vw;
+  display: flex;
+  flex-direction: row;
+}
+.heading {
+  margin: 0;
+  padding: 0;
+  font-size: 3rem;
+  font-weight: 2rem;
+  margin-right: 7rem;
+  margin-top: 1.8rem;
+}
+.speciesContainer {
+  height: 10vh;
+  width: 25vw;
+  /* border: 2px solid yellow; */
+  display: flex;
+  align-items: center;
+}
+.count {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.number {
+  font-weight: 700;
+  font-size: 22px;
+}
+.label {
+  font-weight: 300;
+  font-size: 14px;
+}
+.species {
+  height: 8vh;
+  width: 10vw;
+}
+.customer {
+  border-left: 2px solid black;
+  height: 6vh;
+  width: 11vw;
+  padding-left: 1.5rem;
+}
+.search {
+  margin: 0;
+  padding: 0;
+  height: 7vh;
+  width: 28vw;
+  /* border: 2px solid green; */
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 0.8rem;
+  color: #1e1e1e80;
+  border-radius: 0.5rem;
+  background-color: white;
+}
+.searching {
+  height: 2.3vh;
+  width: 1.5vw;
+  background-color: #c1dcdc;
+  padding: 0.5rem;
+  margin-right: 0.5rem;
+  border-radius: 0.2rem;
+}
+.firstImg {
+  height: 10vh;
+  width: 12vw;
+  padding-top: 14.5rem;
+}
+.secondImg {
+  height: 50vh;
+  width: 14vw;
+  object-fit: cover;
+  margin-left: 7rem;
+  margin-top: 5rem;
+}
+.thirdImg {
+  height: 25vh;
+  width: 5vw;
+  margin-left: 3rem;
+}

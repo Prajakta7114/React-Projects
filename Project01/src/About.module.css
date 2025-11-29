@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.Container {
+  height: 60vh;
+  width: 100vw;
+  /* background-color: beige; */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.passage {
+  color: #1e1e1e80;
+}
+.cardHolder {
+  height: 50vh;
+  width: 85vw;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
