@@ -1,0 +1,47 @@
+.container{
+  height: 4vh;
+  width: 48vw;
+  margin-left: 1rem;
+  /* border: 2px solid black; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navItem{ 
+  display: flex;
+  /* border: 2px solid red; */
+  align-items: center;
+  position: relative;
+  /* justify-content: space-between; */
+}
+.droupDown{
+      height: 1.5vh;
+      width: 1vw;
+      object-fit: cover;
+      margin-left: 0.5rem;
+}
+
+
+.dropdown {
+  position: absolute;
+  top: 100%;                /* navItem च्या खाली */
+  margin-top: 6px;
+  list-style: none;
+  padding: 8px 0;
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  min-width: 150px;
+  z-index: 1000;
+}
+
+ .dropdown li {
+  padding: 8px 12px; 
+   cursor: pointer; 
+  white-space: nowrap; 
+} 
+
+ .dropdown li:hover {
+  background-color: #f2f2f2;
+}
+ 

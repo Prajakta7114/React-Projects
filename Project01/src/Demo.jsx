@@ -58,8 +58,7 @@ function Demo() {
       logop: "answers to any business related inquiry 24/7 and in real-time.",
       categoryimg: "public/Frame 38.png",
       categoryname: "Artificial Plants",
-      passage:
-        "Jorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.",
+      passage: "Jorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.",
       cardimg: "public/Group 10.png",
       cardname: "John Doe",
       proffesion: "Youtuber",

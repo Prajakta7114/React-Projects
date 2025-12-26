@@ -1,0 +1,36 @@
+.history{
+    font-size: 2rem;
+    margin-left: 3rem;
+    border: 2px solid black;
+    padding-left: 3rem;
+    width: 88vw;
+    margin-top: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: 
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.history:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+.cartContainer {
+  margin: 2rem;
+}
+
+.cartCard {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.cartCard img {
+  width: 100px;
+  height: auto;
+}

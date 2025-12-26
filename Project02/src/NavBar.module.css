@@ -1,0 +1,155 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+.mainContainer{
+    height: 10vh;
+    width: 100vw;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+}
+.logo{
+    height: 10vh;
+    width: 6vw;
+    object-fit: cover;
+    /* border: 2px solid blue; */
+    /* padding-left: 1.5rem; */
+}
+.logoimg{
+    height: 10vh;
+    width: 6vw;
+    border-radius: 0.2rem;
+    margin-left: 1.5rem;
+}
+.searchBar{
+    height: 5vh;
+    width: 22vw;
+    border: 2px solid rgb(179, 175, 175);
+    border-radius: 0.4rem;
+    margin-left: 3rem;
+    display: flex;
+    align-items: center;
+}
+.searchBarImg{
+    height: 2.8vh;
+    width: 1.5vw;
+    object-fit: cover;
+    margin-left: 0.3rem;
+    margin-right: 0.5rem;
+
+}
+
+.searchInput {
+  height: 3.5vh;
+  width: 16vw;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  padding-left: 0.5rem;
+}
+
+.cart{
+    height: 5vh;
+    width: 2.5vw;
+    /* border: 2px solid green; */
+    margin-left: 1rem;
+}
+.cartImg{
+    height: 5vh;
+    width: 2.5vW;
+    /* margin-top: 0.7rem; */
+    object-fit: cover;
+}
+.profileContainer{
+    height: 5vh;
+    width: 10vw;
+    /* border: 2px solid violet; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 2.5rem;
+}
+.profilepic{
+    height: 4vh;
+    width: 1.8vw;
+    object-fit: cover;
+    margin-left: 0.8rem;
+}
+.profileContainer {
+  position: relative;
+  /* cursor: pointer; */
+}
+
+.profilepic {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin-left: 8px;
+}
+
+.profileDropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 14vw;
+  padding: 1rem;
+  z-index: 1000;
+}
+
+.profileInfo {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.profilePicLarge {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+
+.profileLinks {
+  list-style: none;
+  padding: 0;
+}
+
+.profileLinks li {
+  padding: 8px 0;
+  /* cursor: pointer; */
+}
+
+.profileLinks li:hover {
+  background-color: #f2f2f2;
+  border-radius: 4px;
+}
+.profileButton{
+    height: 5.5vh;
+    width: 5vw;
+    border-radius: 0.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(243, 152, 40);
+    margin-left: 3.5rem;
+    background-color: rgb(239, 221, 198);
+    border: 2px solid rgb(243, 152, 40);
+}
+.profileButton :hover{
+  background-color: rgb(220, 120, 20);
+  transform: translateY(-1px);
+  transform: scale(0.97);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+/* .loginButton:active {
+  transform: scale(0.97);
+} */
+
+.loginButton:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  box-shadow: none;
+}
